@@ -1,5 +1,5 @@
 (() => {
-const CFG = window.AX_CONFIG || {}; const ROUND = CFG.round || 'ax30-1'; const DEMO = !(CFG.supabaseUrl && CFG.supabaseKey) || /[?&]demo\b/.test(location.search); const TARGET = CFG.target || 1800;
+const CFG = window.AX_CONFIG || {}; const ROUND = CFG.round || 'ax30-1'; const DEMO = !(CFG.supabaseUrl && CFG.supabaseKey) || /[?&]demo\b/.test(location.search); const TARGET = CFG.target || 1500;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const CATC = { L: '#ff4fd8', O: '#22e6ff' };
